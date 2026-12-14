@@ -36,6 +36,7 @@ Specialized for XDU SE students.
 >   - SPM(Software Process Management) 软件项目管理
 >   - Algorithm 算法分析与设计
 >   - SA(Software Architecture) 软件体系架构
+>   - 智能软件概论
 >
 > web 系统分析与设计
 >
