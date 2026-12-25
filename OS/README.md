@@ -8,6 +8,13 @@
 
 (自2021级开始os课设难度加大，可参考新的博客)
 
+博客1:
+
 [操作系统课程设计 | Napleon](https://www.napleon.cn/2023/05/24/操作系统课程设计/)
 
 Contributed by napleon-liu
+
+博客2:
+https://aiydpfs7gq6.feishu.cn/docx/Ppa6ddgF4ozcS4xQcMFcbVyAnVh?from=from_copylink
+
+by [yxwang1215](https://github.com/yxwang1215)
